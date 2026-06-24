@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.vite/
+reference-fswizard-public.png
+feed-speed-*.png
